@@ -1,14 +1,9 @@
 ### Welcome to the official Github account of aisstream.io :ship:
 
-Hello! [aisstream.io](https://aisstream.io) is a free api to stream global AIS data via websockets. With our AIS data stream you are able to track vessel position, identity, port calls and much more. 
+Hello! [aisstream.io](https://aisstream.io) was free api to stream global AIS data via websockets. **The service has closed itself to new sign-ups and is being deprecated on Dec 31st, 2026.**
 
-If you decide to use aisstream in a project, app, or company please open a issue [here](https://github.com/aisstream/Projects-Using-aisstream.io). We would love to hear what aisstream.io is currently being used for! 
 
-### Whats New!
 
-1. **Subscription MMSI filters**. Users can now only recieve messages from the vessels they choose by specifying a list of MMSIs in the `FiltersShipMMSI` subscription property when setting their subscription. 
-
-1. **Subscription message type filters**. Users can now only recieve messages of the types they choose by specifying a list of aisstream.io message types in the `FilterMessageTypes` subscription property when setting their subscription. 
 
 ### Our Repos
 
