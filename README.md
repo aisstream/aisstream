@@ -1,22 +1,11 @@
-### Welcome to the official Github account of aisstream.io :ship:
+# aisstream.io
 
-Hello! [aisstream.io](https://aisstream.io) was free api to stream global AIS data via websockets. **The service has closed itself to new sign-ups and is being deprecated on Dec 31st, 2026.**
+The aisstream.io service ends on 31 December 2026.
 
+After that date the WebSocket stream at stream.aisstream.io will no longer be available, and existing API keys will stop working.
 
+These repositories are archived and kept for reference. Issues and pull requests are closed, and no support is provided here.
 
+If you need AIS data, consider setting up your own AIS receiver and joining a data-sharing network such as AISHub (https://www.aishub.net). AISHub provides data to members who share data from their own stations.
 
-### Our Repos
-
-- [Issue Tracking (Where users can raise issues with the service)](https://github.com/aisstream/issues)
-- [OpenAPI 3.0 definition and libraries for all AIS message types](https://github.com/aisstream/ais-message-models)
-- [Example applications](https://github.com/aisstream/example)
-
-
-### Our Website Resources
-
-- [aisstream.io](https://aisstream.io) 
-- [documentation](https://aisstream.io/documentation) :clipboard:
-
-
-
-
+Thank you to everyone who used aisstream.io and shared their projects.
